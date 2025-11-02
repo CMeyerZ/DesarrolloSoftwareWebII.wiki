@@ -1,15 +1,8 @@
-## Descripción
-Sistema de gestión de biblioteca personal desarrollado con Spring Boot que permite administrar una colección de libros, incluyendo sus detalles, estado de lectura y reseñas.
+## Descripción General
+Este proyecto es una aplicación web llamada BookTrack, desarrollada con Spring Boot y Thymeleaf. Su objetivo es permitir a los usuarios gestionar su colección de libros de manera eficiente.
 
-## Tecnologías Utilizadas
-- Java 17
-- Spring Boot 3.5.7
-- Thymeleaf
-- Spring Web
-- Spring Boot DevTools
-
-## Estructura del Proyecto
 ```
+## Estructura del Proyecto
 evaluacion/
 ├── src/
 │   ├── main/
@@ -31,67 +24,26 @@ evaluacion/
 │   └── test/
 └── pom.xml
 ```
+## Funcionalidades
+Inicio de Sesión
+La aplicación permite a los usuarios iniciar sesión mediante un formulario que solicita el nombre de usuario o correo electrónico y la contraseña. Si las credenciales son incorrectas, se muestra un mensaje de error.
 
-## Modelo de Datos
-
-### Clase Book
-```java
-public class Book {
-    private Long id;          // ID único
-    private String title;     // Título del libro
-    private String author;    // Autor
-    private Integer rating;   // Calificación (1-5)
-    private String category;  // Categoría/Género
-    private Integer pages;    // Número de páginas
-    private String review;    // Reseña
-    private LocalDate startDate; // Fecha inicio lectura
-    private LocalDate endDate;   // Fecha fin lectura
-    private String status;    // Estado de lectura
-    private boolean favorite; // Marcado como favorito
-    private String tags;      // Etiquetas
-    private String coverUrl;  // URL de portada
-}
 ```
 
-## Requisitos del Sistema
-```bash
-# Verificar versión de Java
-java -version # Debe ser 17 o superior
+## Registro de Usuarios
+Los usuarios pueden crear una cuenta a través de un formulario que les permite ingresar su información personal.
 
-# Verificar versión de Maven
-mvn -version # Debe ser 3.6 o superior
 ```
+## Gestión de Libros
+Los usuarios pueden acceder a formularios para crear y editar libros, así como ver una lista de libros disponibles.
 
-## Instalación y Configuración
-
-### Clonar el Repositorio
-```bash
-# Clonar el proyecto
-git clone <url-repositorio>
-
-# Navegar al directorio
-cd evaluacion
 ```
+## Estilo y Diseño
+La aplicación utiliza Bootstrap para el diseño responsivo y una interfaz de usuario atractiva. Las plantillas Thymeleaf permiten la generación dinámica de contenido HTML.
 
-### Compilar y Ejecutar
-```bash
-# Compilar el proyecto
-./mvnw clean package
-
-# Ejecutar la aplicación
-./mvnw spring-boot:run
-```
-
-## Endpoints de la API
-
-| Método | URL | Descripción |
-|--------|-----|-------------|
-| GET | / | Página principal |
-| GET | /login | Página de login |
-| GET | /registro | Página de registro |
-| GET | /libros | Lista de libros |
-| GET | /libros/crear | Formulario nuevo libro |
-| POST | /libros | Crear libro |
-| GET | /libros/{id} | Ver detalles de libro |
-| PUT | /libros/{id} | Actualizar libro |
-| DELETE | /libros/{id} | Eliminar libro |
+## Tecnologías Utilizadas
+- Java 17
+- Spring Boot 3.5.7
+- Thymeleaf
+- Spring Web
+- Spring Boot DevTools
